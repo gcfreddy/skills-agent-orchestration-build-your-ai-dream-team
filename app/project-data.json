@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "name": "Northstar Onboarding",
+      "owner": "Mina Patel",
+      "status": "On track",
+      "recentActivity": "Welcome flow review completed; feedback is being incorporated.",
+      "priority": "High",
+      "summary": "Make the first-week experience clearer for new customers and support teams."
+    },
+    {
+      "name": "Atlas Reporting",
+      "owner": "Jordan Lee",
+      "status": "In progress",
+      "recentActivity": "Data export prototype shared for stakeholder review.",
+      "priority": "Medium",
+      "summary": "Give account teams a dependable way to review monthly product usage."
+    },
+    {
+      "name": "Field Notes Mobile",
+      "owner": "Sam Rivera",
+      "status": "At risk",
+      "recentActivity": "Offline sync testing uncovered a few edge cases to resolve.",
+      "priority": "High",
+      "summary": "Help field teams capture and revisit notes when connectivity is limited."
+    },
+    {
+      "name": "Greenlight Design System",
+      "owner": "Avery Chen",
+      "status": "Planning",
+      "recentActivity": "Component inventory and initial accessibility checks are underway.",
+      "priority": "Low",
+      "summary": "Create reusable interface patterns that keep product experiences consistent."
+    }
+  ]
+}
